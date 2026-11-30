@@ -5,9 +5,59 @@
     <description>Repair cafe in Gorredijk</description>
     <link>http://localhost:4000/</link>
     <atom:link href="http://localhost:4000/feed.xml" rel="self" type="application/rss+xml" />
-    <pubDate>Wed, 20 May 2026 10:29:01 +0200</pubDate>
-    <lastBuildDate>Wed, 20 May 2026 10:29:01 +0200</lastBuildDate>
+    <pubDate>Mon, 30 Nov 2026 11:53:57 +0100</pubDate>
+    <lastBuildDate>Mon, 30 Nov 2026 11:53:57 +0100</lastBuildDate>
     <generator>Jekyll v4.4.1</generator>
+    
+      <item>
+        <title>Rabo clubsupport</title>
+        <description>&lt;p&gt;Via deze weg willen we graag iedereen bedanken die voor ons heeft gestemd bij rabo clubsupport!&lt;/p&gt;
+
+&lt;p&gt;Dankzij jullie hebben we € 454,91 gekregen ter ondersteuning van het repair cafe.&lt;/p&gt;
+
+&lt;p&gt;&lt;img src=&quot;/img/rabo-gift.jpg&quot; alt=&quot;Foto van Henk en Rob bij onvangst&quot; /&gt;&lt;/p&gt;
+
+</description>
+        <pubDate>Fri, 16 Oct 2026 00:00:00 +0200</pubDate>
+        <link>http://localhost:4000/2026/10/16/rabo-club/</link>
+        <guid isPermaLink="true">http://localhost:4000/2026/10/16/rabo-club/</guid>
+        
+        <category>cafe</category>
+        
+        <category>repair-cafe</category>
+        
+        
+      </item>
+    
+      <item>
+        <title>Het repair cafe in Gorredijk in beeld</title>
+        <description>&lt;p&gt;Inmiddels zijn wij al meer dan een jaar bezig met repareren in het Repair Cafe in Gorredijk.
+Ook is er met samenwerking van de bibliotheek het linux Repair Cafe opgezet.&lt;/p&gt;
+
+&lt;p&gt;Een mooi moment om ook in beeld te bekijken wat wij allemaal doen.&lt;/p&gt;
+
+&lt;p&gt;In oktober is ActiefGorredijkTV bij ons langsgeweest. 
+Het item over het Repair Cafe is vanaf 13:26 te bekijken.&lt;/p&gt;
+
+&lt;iframe width=&quot;420&quot; height=&quot;315&quot; src=&quot;https://www.youtube.com/embed/h9eiOKxUew0&quot;&gt;
+&lt;/iframe&gt;
+
+&lt;p&gt;Ook is GrootFryslân wezen kijken in augustus, onderstaand kunt u dit item bekijken.&lt;/p&gt;
+
+&lt;iframe width=&quot;420&quot; height=&quot;315&quot; src=&quot;https://www.youtube.com/embed/5WB8N4QLjiQ&quot;&gt;
+&lt;/iframe&gt;
+
+</description>
+        <pubDate>Wed, 07 Oct 2026 00:00:00 +0200</pubDate>
+        <link>http://localhost:4000/2026/10/07/repaircafe-inbeeld/</link>
+        <guid isPermaLink="true">http://localhost:4000/2026/10/07/repaircafe-inbeeld/</guid>
+        
+        <category>cafe</category>
+        
+        <category>repair-cafe</category>
+        
+        
+      </item>
     
       <item>
         <title>eerste jaar van het Repaircafé </title>
